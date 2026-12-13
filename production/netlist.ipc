@@ -1,0 +1,92 @@
+P  JOB   nrf54L15-temp-humidity-board                                           
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 unconnected-(U1-3V3_OUT-Pad28)                                    
+P  NNAMEM0001 unconnected-(U1-54L15_RX20-Pad16)                                 
+P  NNAMEM0002 unconnected-(U1-54L15_TX20-Pad15)                                 
+P  NNAMEM0003 unconnected-(U1-D0-Pad1)                                          
+P  NNAMEM0004 unconnected-(U1-D1-Pad2)                                          
+P  NNAMEM0005 unconnected-(U1-D10-Pad11)                                        
+P  NNAMEM0006 unconnected-(U1-D11-Pad17)                                        
+P  NNAMEM0007 unconnected-(U1-D12-Pad18)                                        
+P  NNAMEM0008 unconnected-(U1-D13-Pad19)                                        
+P  NNAMEM0009 unconnected-(U1-D14-Pad20)                                        
+P  NNAMEM000A unconnected-(U1-D15-Pad21)                                        
+P  NNAMEM000B unconnected-(U1-D2-Pad3)                                          
+P  NNAMEM000C unconnected-(U1-D3-Pad4)                                          
+P  NNAMEM000D unconnected-(U1-D6-Pad7)                                          
+P  NNAMEM000E unconnected-(U1-D7-Pad8)                                          
+P  NNAMEM000F unconnected-(U1-D8-Pad9)                                          
+P  NNAMEM000G unconnected-(U1-D9-Pad10)                                         
+P  NNAMEM000H unconnected-(U1-GND-Pad26)                                        
+P  NNAMEM000I unconnected-(U1-NFC1-Pad33)                                       
+P  NNAMEM000J unconnected-(U1-NFC2-Pad34)                                       
+P  NNAMEM000K unconnected-(U1-SAMD11_EN-Pad27)                                  
+P  NNAMEM000L unconnected-(U1-SAMD11_SWCLK-Pad30)                               
+P  NNAMEM000M unconnected-(U1-SAMD11_SWDIO-Pad29)                               
+P  NNAMEM000N unconnected-(U1-USER_LED-Pad22)                                   
+P  NNAMEM000O unconnected-(U1-VBUS-Pad14)                                       
+P  NNAMEM000P unconnected-(U1-nRF54_EN-Pad25)                                   
+P  NNAMEM000Q unconnected-(U1-nRF54_SWCLK-Pad24)                                
+P  NNAMEM000R unconnected-(U1-nRF54_SWDIO-Pad23)                                
+327/SCL             R1    -2          A01X+019719Y-016732X0404Y0551R180 S2      
+327/SCL             U2    -2          A01X+019528Y-019094X0197Y0118R090 S2      
+327/SCL             U1    -6          A01X+025361Y-013944X1083Y0787R270 S2      
+327/SDA             R2    -2          A01X+021097Y-017913X0404Y0551R180 S2      
+327/SDA             U2    -1          A01X+019843Y-019094X0197Y0118R090 S2      
+327/SDA             U1    -5          A01X+026361Y-013944X1083Y0787R270 S2      
+317GND              VIA        MD0118PA00X+029361Y-021427X0236Y0000R000 S3      
+317GND              VIA        MD0118PA00X+020079Y-019882X0236Y0000R000 S3      
+327GND              C1    -2          A01X+021831Y-022047X0394Y0571R000 S2      
+327GND              U2    -4          A01X+019843Y-019646X0197Y0118R090 S2      
+327GND              U1    -13         A01X+029361Y-020308X1083Y0787R090 S2      
+327GND              U1    -32         A01X+025402Y-017520X0984Y0433R180 S2      
+317GND              J1    -2    D0295PA00X+020866Y-014764X0472Y0689R090 S0      
+327M0000            U1    -28         A01X+028766Y-017626X0669Y0000R270 S2      
+327M0001            U1    -16         A01X+027861Y-019095X0669Y0000R270 S2      
+327M0002            U1    -15         A01X+028861Y-019095X0669Y0000R270 S2      
+327M0003            U1    -1          A01X+030361Y-013944X1083Y0787R270 S2      
+327M0004            U1    -2          A01X+029361Y-013944X1083Y0787R270 S2      
+327M0005            U1    -11         A01X+027361Y-020308X1083Y0787R090 S2      
+327M0006            U1    -17         A01X+026861Y-019095X0669Y0000R270 S2      
+327M0007            U1    -18         A01X+025861Y-019095X0669Y0000R270 S2      
+327M0008            U1    -19         A01X+025861Y-015095X0669Y0000R270 S2      
+327M0009            U1    -20         A01X+026861Y-015095X0669Y0000R270 S2      
+327M000A            U1    -21         A01X+027861Y-015095X0669Y0000R270 S2      
+327M000B            U1    -3          A01X+028361Y-013944X1083Y0787R270 S2      
+327M000C            U1    -4          A01X+027361Y-013944X1083Y0787R270 S2      
+327M000D            U1    -7          A01X+024361Y-013944X1083Y0787R270 S2      
+327M000E            U1    -8          A01X+024361Y-020308X1083Y0787R090 S2      
+327M000F            U1    -9          A01X+025361Y-020308X1083Y0787R090 S2      
+327M000G            U1    -10         A01X+026361Y-020308X1083Y0787R090 S2      
+327M000H            U1    -26         A01X+029766Y-017626X0669Y0000R270 S2      
+327M000I            U1    -33         A01X+023621Y-015468X0906Y0394R180 S2      
+327M000J            U1    -34         A01X+023621Y-014878X0906Y0394R180 S2      
+327M000K            U1    -27         A01X+028766Y-016626X0669Y0000R270 S2      
+327M000L            U1    -30         A01X+027766Y-017626X0669Y0000R270 S2      
+327M000M            U1    -29         A01X+027766Y-016626X0669Y0000R270 S2      
+327M000N            U1    -22         A01X+028861Y-015095X0669Y0000R270 S2      
+327M000O            U1    -14         A01X+030361Y-020308X1083Y0787R090 S2      
+327M000P            U1    -25         A01X+029766Y-016626X0669Y0000R270 S2      
+327M000Q            U1    -24         A01X+030766Y-017626X0669Y0000R270 S2      
+327M000R            U1    -23         A01X+030766Y-016626X0669Y0000R270 S2      
+317N/C              REF** -1    D0866PA00X+030512Y-022244X1496Y0000R000 S0      
+317N/C              REF** -1    D0866PA00X+018602Y-022244X1496Y0000R000 S0      
+317N/C              REF** -1    D0866PA00X+018602Y-012106X1496Y0000R000 S0      
+317N/C              REF** -1    D0866PA00X+030413Y-012106X1496Y0000R000 S0      
+317NET-(J1-PIN_1)   VIA        MD0118PA00X+025295Y-016240X0236Y0000R000 S3      
+327NET-(J1-PIN_1)   U1    -31         A01X+025402Y-016732X0984Y0433R180 S2      
+317NET-(J1-PIN_1)   J1    -1    D0295PA00X+020866Y-013976X0472Y0689R090 S0      
+317VCC              VIA        MD0118PA00X+019291Y-019882X0236Y0000R000 S3      
+317VCC              VIA        MD0118PA00X+028346Y-021457X0236Y0000R000 S3      
+317VCC              VIA        MD0118PA00X+021063Y-017323X0236Y0000R000 S3      
+317VCC              VIA        MD0118PA00X+020374Y-021752X0236Y0000R000 S3      
+327VCC              C1    -1          A01X+021083Y-022047X0394Y0571R000 S2      
+327VCC              R1    -1          A01X+020438Y-016732X0404Y0551R180 S2      
+327VCC              R2    -1          A01X+021816Y-017913X0404Y0551R180 S2      
+327VCC              U2    -3          A01X+019528Y-019646X0197Y0118R090 S2      
+327VCC              U1    -12         A01X+028361Y-020308X1083Y0787R090 S2      
+999                                                                             
